@@ -1,0 +1,5 @@
+measure,comparison,adverse minus fair,95% low,95% high,conclusion
+delay rate (points),crude,15.707228586487755,12.549185613249977,19.00211513237014,higher in adverse
+delay rate (points),adjusted,15.39728403781146,12.338092179468209,18.352631746027093,higher in adverse
+mean delay (minutes),crude,16.63201710520457,12.509829557897158,20.857847469221053,higher in adverse
+mean delay (minutes),adjusted,15.964214445928707,12.29503592256928,19.910971940630393,higher in adverse

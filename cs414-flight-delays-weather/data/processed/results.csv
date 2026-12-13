@@ -1,0 +1,10 @@
+measure,value
+departed flights analysed,"38,810"
+adverse-weather share (%),12.11
+"delay rate, fair (%)",25.66
+"delay rate, adverse (%)",41.37
+chi-square p-value,7.984e-113
+adjusted delay-rate gap (points),15.4
+adjusted mean-delay gap (minutes),15.96
+"cancellation rate, fair (%)",2.476
+"cancellation rate, adverse (%)",6.45

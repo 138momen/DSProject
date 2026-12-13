@@ -1,0 +1,129 @@
+stage,table,rows,columns,column,dtype,missing,hidden_M
+1 before,BTS flights,395432,13,FlightDate,str,0,0
+1 before,BTS flights,395432,13,Reporting_Airline,str,0,0
+1 before,BTS flights,395432,13,Flight_Number_Reporting_Airline,str,0,0
+1 before,BTS flights,395432,13,Origin,str,0,0
+1 before,BTS flights,395432,13,Dest,str,0,0
+1 before,BTS flights,395432,13,CRSDepTime,str,0,0
+1 before,BTS flights,395432,13,DepDelay,str,11246,0
+1 before,BTS flights,395432,13,DepDelayMinutes,str,11246,0
+1 before,BTS flights,395432,13,DepDel15,str,11246,0
+1 before,BTS flights,395432,13,Cancelled,str,0,0
+1 before,BTS flights,395432,13,CancellationCode,str,383738,0
+1 before,BTS flights,395432,13,Diverted,str,0,0
+1 before,BTS flights,395432,13,Distance,str,0,0
+1 before,Open-Meteo weather,15360,10,time,str,0,0
+1 before,Open-Meteo weather,15360,10,temperature_2m,float64,0,0
+1 before,Open-Meteo weather,15360,10,relative_humidity_2m,int64,0,0
+1 before,Open-Meteo weather,15360,10,precipitation,float64,0,0
+1 before,Open-Meteo weather,15360,10,snowfall,float64,0,0
+1 before,Open-Meteo weather,15360,10,pressure_msl,float64,0,0
+1 before,Open-Meteo weather,15360,10,cloud_cover,int64,0,0
+1 before,Open-Meteo weather,15360,10,wind_speed_10m,float64,0,0
+1 before,Open-Meteo weather,15360,10,wind_gusts_10m,float64,0,0
+1 before,Open-Meteo weather,15360,10,airport,str,0,0
+1 before,METAR station,15353,9,station,str,0,0
+1 before,METAR station,15353,9,valid,str,0,0
+1 before,METAR station,15353,9,tmpf,str,0,1
+1 before,METAR station,15353,9,relh,str,0,1
+1 before,METAR station,15353,9,mslp,str,0,11
+1 before,METAR station,15353,9,vsby,str,0,0
+1 before,METAR station,15353,9,sknt,str,0,4
+1 before,METAR station,15353,9,gust,str,0,13083
+1 before,METAR station,15353,9,wxcodes,str,1,13744
+2 after,merged flights + weather,40000,58,flight_date,datetime64[us],0,0
+2 after,merged flights + weather,40000,58,reporting_airline,str,0,0
+2 after,merged flights + weather,40000,58,flight_number_reporting_airline,str,0,0
+2 after,merged flights + weather,40000,58,airport,str,0,0
+2 after,merged flights + weather,40000,58,dest,str,0,0
+2 after,merged flights + weather,40000,58,crs_dep_time,str,0,0
+2 after,merged flights + weather,40000,58,dep_delay,float64,1140,0
+2 after,merged flights + weather,40000,58,dep_delay_minutes,float64,1140,0
+2 after,merged flights + weather,40000,58,dep_del15,float64,1140,0
+2 after,merged flights + weather,40000,58,cancelled,float64,0,0
+2 after,merged flights + weather,40000,58,cancellation_code,str,38810,0
+2 after,merged flights + weather,40000,58,diverted,float64,0,0
+2 after,merged flights + weather,40000,58,distance,float64,0,0
+2 after,merged flights + weather,40000,58,sched_dep_local,datetime64[us],0,0
+2 after,merged flights + weather,40000,58,cancel_reason,str,38810,0
+2 after,merged flights + weather,40000,58,extreme_delay,bool,0,0
+2 after,merged flights + weather,40000,58,sched_dep_utc,"datetime64[us, UTC]",0,0
+2 after,merged flights + weather,40000,58,hour_utc,"datetime64[us, UTC]",0,0
+2 after,merged flights + weather,40000,58,om_temp_c,float64,0,0
+2 after,merged flights + weather,40000,58,om_humidity_pct,int64,0,0
+2 after,merged flights + weather,40000,58,precip_mm,float64,0,0
+2 after,merged flights + weather,40000,58,snow_cm,float64,0,0
+2 after,merged flights + weather,40000,58,om_pressure_hpa,float64,0,0
+2 after,merged flights + weather,40000,58,om_cloud_pct,int64,0,0
+2 after,merged flights + weather,40000,58,om_wind_kmh,float64,0,0
+2 after,merged flights + weather,40000,58,gust_kmh,float64,0,0
+2 after,merged flights + weather,40000,58,valid,"datetime64[us, UTC]",20,0
+2 after,merged flights + weather,40000,58,tmpf,float64,22,0
+2 after,merged flights + weather,40000,58,relh,float64,22,0
+2 after,merged flights + weather,40000,58,mslp,float64,53,0
+2 after,merged flights + weather,40000,58,vsby,float64,20,0
+2 after,merged flights + weather,40000,58,sknt,float64,26,0
+2 after,merged flights + weather,40000,58,gust,float64,33389,0
+2 after,merged flights + weather,40000,58,wxcodes,str,35943,0
+2 after,merged flights + weather,40000,58,storm_or_ice,bool,0,0
+2 after,merged flights + weather,40000,58,hour_sin,float64,0,0
+2 after,merged flights + weather,40000,58,hour_cos,float64,0,0
+2 after,merged flights + weather,40000,58,tmpf_filled,float64,0,0
+2 after,merged flights + weather,40000,58,tmpf_imputed,bool,0,0
+2 after,merged flights + weather,40000,58,relh_filled,float64,0,0
+2 after,merged flights + weather,40000,58,relh_imputed,bool,0,0
+2 after,merged flights + weather,40000,58,mslp_filled,float64,0,0
+2 after,merged flights + weather,40000,58,mslp_imputed,bool,0,0
+2 after,merged flights + weather,40000,58,vsby_filled,float64,0,0
+2 after,merged flights + weather,40000,58,vsby_imputed,bool,0,0
+2 after,merged flights + weather,40000,58,sknt_filled,float64,0,0
+2 after,merged flights + weather,40000,58,sknt_imputed,bool,0,0
+2 after,merged flights + weather,40000,58,vsby_median,float64,0,0
+2 after,merged flights + weather,40000,58,vsby_knn,float64,0,0
+2 after,merged flights + weather,40000,58,rain,bool,0,0
+2 after,merged flights + weather,40000,58,snow,bool,0,0
+2 after,merged flights + weather,40000,58,gusty,bool,0,0
+2 after,merged flights + weather,40000,58,low_visibility,bool,0,0
+2 after,merged flights + weather,40000,58,adverse,bool,0,0
+2 after,merged flights + weather,40000,58,year,int32,0,0
+2 after,merged flights + weather,40000,58,year_month,str,0,0
+2 after,merged flights + weather,40000,58,local_hour,int32,0,0
+2 after,merged flights + weather,40000,58,time_block,str,0,0
+2 after,weather by airport-hour,15360,38,om_temp_c,float64,0,0
+2 after,weather by airport-hour,15360,38,om_humidity_pct,int64,0,0
+2 after,weather by airport-hour,15360,38,precip_mm,float64,0,0
+2 after,weather by airport-hour,15360,38,snow_cm,float64,0,0
+2 after,weather by airport-hour,15360,38,om_pressure_hpa,float64,0,0
+2 after,weather by airport-hour,15360,38,om_cloud_pct,int64,0,0
+2 after,weather by airport-hour,15360,38,om_wind_kmh,float64,0,0
+2 after,weather by airport-hour,15360,38,gust_kmh,float64,0,0
+2 after,weather by airport-hour,15360,38,airport,str,0,0
+2 after,weather by airport-hour,15360,38,hour_utc,"datetime64[us, UTC]",0,0
+2 after,weather by airport-hour,15360,38,valid,"datetime64[us, UTC]",29,0
+2 after,weather by airport-hour,15360,38,tmpf,float64,30,0
+2 after,weather by airport-hour,15360,38,relh,float64,30,0
+2 after,weather by airport-hour,15360,38,mslp,float64,38,0
+2 after,weather by airport-hour,15360,38,vsby,float64,29,0
+2 after,weather by airport-hour,15360,38,sknt,float64,33,0
+2 after,weather by airport-hour,15360,38,gust,float64,13094,0
+2 after,weather by airport-hour,15360,38,wxcodes,str,13755,0
+2 after,weather by airport-hour,15360,38,storm_or_ice,bool,0,0
+2 after,weather by airport-hour,15360,38,hour_sin,float64,0,0
+2 after,weather by airport-hour,15360,38,hour_cos,float64,0,0
+2 after,weather by airport-hour,15360,38,tmpf_filled,float64,0,0
+2 after,weather by airport-hour,15360,38,tmpf_imputed,bool,0,0
+2 after,weather by airport-hour,15360,38,relh_filled,float64,0,0
+2 after,weather by airport-hour,15360,38,relh_imputed,bool,0,0
+2 after,weather by airport-hour,15360,38,mslp_filled,float64,0,0
+2 after,weather by airport-hour,15360,38,mslp_imputed,bool,0,0
+2 after,weather by airport-hour,15360,38,vsby_filled,float64,0,0
+2 after,weather by airport-hour,15360,38,vsby_imputed,bool,0,0
+2 after,weather by airport-hour,15360,38,sknt_filled,float64,0,0
+2 after,weather by airport-hour,15360,38,sknt_imputed,bool,0,0
+2 after,weather by airport-hour,15360,38,vsby_median,float64,0,0
+2 after,weather by airport-hour,15360,38,vsby_knn,float64,0,0
+2 after,weather by airport-hour,15360,38,rain,bool,0,0
+2 after,weather by airport-hour,15360,38,snow,bool,0,0
+2 after,weather by airport-hour,15360,38,gusty,bool,0,0
+2 after,weather by airport-hour,15360,38,low_visibility,bool,0,0
+2 after,weather by airport-hour,15360,38,adverse,bool,0,0
